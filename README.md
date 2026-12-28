@@ -3,7 +3,7 @@ This is the repository for our WSDM 2027 publication
 
 ## Introduction
 
-This is the repo of "HiTER: Routing Questions to Evolving Experts in Hyperbolic Space" Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM), 2027
+This is the repo of "HiTER: Routing Questions to Evolving Experts in Hyperbolic Space" in Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM), 2027
 
 ## Preparing Data
 
